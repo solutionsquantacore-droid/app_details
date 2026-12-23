@@ -18,7 +18,7 @@
     "package": "com.quantacore.littleartists",
     "download_url": "https://play.google.com/store/apps/details?id=com.quantacore.littleartists",
     "thumbnail_url": "https://github.com/solutionsquantacore-droid/app_details/blob/main/thumbnails/little_artists.webp",
-    "enable": "false"
+    "enable": "true"
   },
   {
     "title": "ExpenseQ",
