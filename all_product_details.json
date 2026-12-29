@@ -25,7 +25,7 @@
     "package": "com.quantacore.littletales",
     "download_url": "https://play.google.com/store/apps/details?id=com.quantacore.littletales",
     "thumbnail_url": "https://github.com/solutionsquantacore-droid/app_details/blob/main/thumbnails/little_tales.webp",
-    "enable": "false"
+    "enable": "true"
   },
   {
     "title": "ExpenseQ",
